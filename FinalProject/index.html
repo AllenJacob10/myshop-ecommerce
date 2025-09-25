@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Shop - Creative E-commerce</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Orbitron&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">My Shop</div>
+        <nav>
+            <a href="#home" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-right">
+            <input type="search" placeholder="Search products..." id="search" />
+            <button class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> Cart (<span id="cartCount">0</span>)</button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Welcome to My Shop</h2>
+        <p>Discover quality products at the best prices!</p>
+    </section>
+
+    <main>
+        <section id="products" class="products"></section>
+
+        <section id="about" class="info-section">
+            <h2>About Us</h2>
+            <p>Welcome to My Shop, your number one source for all things tech. We're dedicated to giving you the very best of electronics with a focus on quality, customer service, and uniqueness.</p>
+        </section>
+
+        <section id="contact" class="info-section">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us at <a href="mailto:support@myshop.com">support@myshop.com</a> or call us at (123) 456-7890.</p>
+        </section>
+    </main>
+
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Your Cart</h3>
+        <ul id="cartItems"></ul>
+        <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+
+    <footer>
+        <p>© 2025 My Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
